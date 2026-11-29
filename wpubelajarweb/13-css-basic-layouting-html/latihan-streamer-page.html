@@ -171,7 +171,7 @@
         main .schedule ul li {
             margin-bottom: 10px;
             padding: 10px;
-            transition: 0.3s;
+            transition: 0.6s;
         }
 
         main .schedule ul li:nth-child(even) {
@@ -183,12 +183,80 @@
             font-size: 24px;
             transform: scale(1.02);
             color: #0973b5;
+            cursor: pointer;
+
+            b {
+                color: #f1f1f1;
+            }
+        }
+
+        main .schedule ul li b {
+            color: #0973b5;
+            transition: 0.6s;
         }
 
         :is(.schedule, .gallery) h3 {
             margin-bottom: 20px;
             text-align: center;
             font-size: 24px;
+        }
+
+        main .gallery {
+            text-align: center;
+        }
+
+        main .gallery h3 {
+            text-align: left;
+            margin-bottom: 30px;
+            border-left: 6px solid #0973b5;
+            padding-left: 15px;
+            border-radius: 5px;
+        }
+
+        main .gallery .video-item {
+            display: inline-block;
+            width: auto;
+            margin: 1%;
+            background-color: #182134;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid #1f2a41;
+            text-align: left;
+
+            transition: 0.6s;
+        }
+
+        main .gallery .video-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        main .gallery .video-item .video-info {
+            padding-left: 15px;
+            padding-bottom: 5px;
+        }
+
+        main .gallery .video-item .video-info h4 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        main .gallery .video-item .video-info p {
+            font-size: 14px;
+            color: #a0a0a0;
+        }
+
+        main .gallery:has(.video-item:hover) .video-item:not(:hover) {
+            opacity: 0.5;
+            filter: blur(2px);
+        }
+
+        main .gallery .video-item:hover {
+            box-shadow: 0px 10px 20px rgba(64, 92, 230, 0.4);
+            transform: translateY(-5px);
+            font-size: 24px;
+            cursor: pointer;
         }
     </style>
 </head>
@@ -257,7 +325,7 @@
         <figure class="video-item">
             <img src="assets/highlight4.webp" alt="Clip 3">
             <figcaption class="video-info">
-                <h4>I Rebuild the Soviet Union to End NATO in Modern Day HOI4</h4>
+                <h4>I Rebuild the Soviet Union to End NATO</h4>
                 <p>260K Views • 3 weeks ago</p>
             </figcaption>
         </figure>
@@ -274,6 +342,6 @@
     </main>
 
     <!-- Chat Button -->
-    <a href="#" class="chat-btn" title="Join Discord Support">💬</a>
+    <a href="https://discord.gg/Yvgbh7Xjfa" class="chat-btn" title="Join Discord Support">💬</a>
     </body>
     </html>
